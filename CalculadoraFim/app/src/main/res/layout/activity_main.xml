@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutPrincipal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Nome -->
+    <TextView
+        android:id="@+id/tvNomeAluno"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Carlos Henrique Santos das Neves de Almeida Feu"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:backgroundTint="#E0E0E8"
+        android:padding="8dp" />
+
+    <!-- Idade -->
+    <Spinner
+        android:id="@+id/spinnerGenero"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="8dp" />
+
+    <EditText
+        android:id="@+id/etIdade"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Digite sua idad0e"
+        android:inputType="number"
+        android:maxLength="3"
+        android:digits="0123456789"
+        android:textColor="#000000"
+        android:textSize="16sp" />
+
+    <!-- Gênero -->
+
+    <!-- Botão Calcular -->
+    <Button
+        android:id="@+id/btnCalcular"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calcular"
+        android:fontFamily="sans-serif"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:backgroundTint="#3F51B5"
+        android:padding="12dp"
+        android:drawableStart="@android:drawable/ic_menu_info_details" />
+
+    <!-- Resultado -->
+    <TextView
+        android:id="@+id/tvResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:fontFamily="sans-serif"
+        android:textColor="#000000"
+        android:textSize="16sp"
+        android:padding="8dp" />
+
+</LinearLayout>
