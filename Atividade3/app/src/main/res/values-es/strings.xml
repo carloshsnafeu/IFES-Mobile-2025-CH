@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Ejercicio 3</string>
+    <string name="series">Series</string>
+    <string name="filmes">Películas</string>
+    <string name="minha_lista_texto">Mi Lista</string>
+    <string name="assistir">Ver</string>
+    <string name="minha_lista">Mi Lista</string>
+    <string name="detalhes">Detalles</string>
+    <string name="descoberta">Descubrimiento</string>
+    <string name="suspense">Suspenso</string>
+    <string name="acao">Acción</string>
+    <string name="lancamento">Estreno</string>
+</resources>
